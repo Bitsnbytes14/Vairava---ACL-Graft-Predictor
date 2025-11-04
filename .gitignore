@@ -1,0 +1,9 @@
+kneemridataset/
+bin/
+include/
+lib/
+share/
+*.cfg
+
+datasets/
+MosMedData/
